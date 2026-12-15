@@ -1,45 +1,9 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=BDBDC8&height=140&section=header" />
 
 # 📖 𝙰𝚋𝚘𝚞𝚝 𝙼𝚎...
-🎓 Sophomore at **Dongguk University**, majoring in **Information & Communication Engineering**  
-  
-🌱 **Currently learning**:
-- **basic programming**  *(C++, Java, Python, etc...)*
-- **Data Structures & Algorithms**
+I'm Ironman
 
-<br>
 
-## 💬 𝙼𝚢 𝙲𝙻𝙸 𝙿𝚛𝚘𝚏𝚒𝚕𝚎
-
-A simple **Command Line Interface** program that introduces myself right in your terminal.🚀
-
-<img src="https://github.com/user-attachments/assets/d4040fa5-fe61-496e-8f4c-42b5624a8ee8" width="500" alt="CLI Profile Screenshot" />
-
-<br><br>
-
-## 📦 𝙸𝚗𝚜𝚝𝚊𝚕𝚕𝚊𝚝𝚒𝚘𝚗
-
-```bash
-# 1. Clone this repository
-git clone https://github.com/sumin2385/CLIck-Me.git
-
-# 2. Create a virtual environment
-python -m venv hellopy-cli
-
-# 3. Activate the virtual environment
-# Windows
-hellopy-cli\Scripts\activate.bat
-
-# macOS / Linux
-source hellopy-cli/bin/activate
-
-# 4. Install dependencies
-pip install click colorama pyfiglet rich
-
-# 5. Usage
-python suminnn/cli-proflie_with_AI.py
-
-```
 
 <br>
 
